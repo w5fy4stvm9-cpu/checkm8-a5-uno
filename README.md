@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [PaperM0](https://github.com/PaperM0) project's [checkm8-a5-uno](https://github.com/PaperM0/checkm8-a5-uno). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # checkm8-a5 on Arduino Uno — Apple TV 3,1 / iPhone 4S
 
 把 `checkm8` 的 A5 移植（[synackuk/checkm8-a5](https://github.com/synackuk/checkm8-a5)）跑在一块
